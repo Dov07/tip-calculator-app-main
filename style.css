@@ -1,0 +1,257 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+:root{
+    
+--Green400: hsl(172, 67%, 45%);
+--Green900: hsl(183, 100%, 15%);
+--Grey500: hsl(186, 14%, 43%);
+--Grey400: hsl(184, 14%, 56%);
+--Grey200: hsl(185, 41%, 84%);
+--Grey50: hsl(189, 47%, 97%);
+--White: hsl(0, 100%, 100%);
+}
+body{
+    height: auto;
+    font-size: 10px;
+    background-color: var(--Grey200);
+    font-family: 'Space Mono', 'sans-serif';
+    font-weight: 700;
+
+}
+
+main{
+   
+    width: 70rem;
+    height: auto;
+    font-size: 2.4rem;
+    margin:3rem auto;
+    display: grid;
+    gap: 5rem;
+    
+}
+h1{
+    font-size: 1.4rem;
+    text-align: center;
+    color: var(--Grey400);
+    letter-spacing: 5px;
+}
+.hero{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--White);
+    padding: 2rem;
+    gap: 2rem;
+    border-radius: 1rem;
+    width: 100%;
+}
+
+.left{
+    width: 45%;
+    flex: 0 0 45%;
+    min-width: 0;
+}
+.left-top{
+    display: grid;
+    gap:2rem
+}
+.Ftext{
+    display: grid;
+    gap: 0;
+}
+.Ftext h3{
+    font-size: 1.2rem;
+    color: var(--Grey500);
+}
+.Ftext input, .textNumber{
+    width: 100%;
+    height: auto;
+    padding: 0.3rem;
+    border:none;
+    background-color: #f4fafa;
+    border-radius: 0.3rem;
+    background-image:url(/images/icon-dollar.svg);
+    background-repeat: no-repeat;
+    background-position: 10px 15px;
+    text-align: right;
+    font-size: large;
+    font-weight: 700;
+    color: var(--Green900);
+    padding: 0.8rem 1rem;
+}
+.tipText h3 {
+     font-size: 1.2rem;
+    color: var(--Grey500);
+}
+
+
+
+
+.options{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 0.5rem;
+
+}
+
+.options button{
+    width: 9rem;
+    padding: 0.5rem;
+    background-color: var(--Green900);
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--White);
+    border-radius: 0.5rem;
+}
+.options button:hover{
+    cursor: pointer;
+    background-color: var(--Green400);
+    color: var(--Green900);
+    border: none;
+      transition:0.2s;
+}
+.costum{
+    width: 9rem;
+    height: auto;
+   background-color: #f4fafa;
+   border-radius: 0.5rem;
+   font-size: 1rem;
+   text-align: right;
+    /* padding: 1rem; */
+}
+
+.people-flex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.error-text{
+  display: none;
+  font-size: 1rem;
+}
+
+.right{
+    width: 50%;
+    flex: 0 0 50%;
+    min-width: 0;
+    height: auto;
+    background-color: var(--Green900);
+    display: grid;
+    gap: 5rem;
+    padding: 2rem;
+    font-size: 1.4rem;
+    border-radius: 1rem;
+}
+.satir{
+    display: flex;
+    justify-content: space-between;
+}
+
+.totalA, .totalB{
+    color: var(--Green400);
+    font-size: 2.4rem;
+}
+.f1{
+    color: var(--White);
+}
+.f1 p {
+    font-size: 1rem;
+    font-weight: 700;
+}
+.f1 span{
+    color: var(--Grey400);
+    font-size: 1rem;
+}
+.peopleText{
+    font-size: 1rem;
+}
+.reset{
+    width: 100%;
+    height: auto;
+    background-color: var(--Green400);
+    border-radius: 0.3rem;
+    padding: 0.3rem;
+    font-size: 2rem;
+    color: var(--Green900);
+    font-weight: 600;
+
+}
+.reset:hover{
+    background-color: var(--Grey200);
+    cursor: pointer;
+}
+
+
+footer{
+    text-align: center;
+    position: static;
+    margin-top: 3rem;
+    padding: 2rem 1rem;
+    background-color: transparent;
+}
+
+
+@media (max-width: 500px) {
+    body {
+        width: 100%;
+        font-size: 9px;
+    }
+
+    main {
+        width: 100%;
+        height: auto;
+        margin: 1rem auto;
+        gap: 0;
+    }
+
+    .hero {
+        width: 100%;
+        display: flex;
+        flex-direction:row;
+        gap: 1.5rem;
+        padding: 1.5rem;
+    }
+
+    .left {
+        width: 100%;
+        flex: 0 0 100%;
+        height: auto;
+    }
+
+    .left-top {
+        width: 100%;
+    }
+
+    .Ftext {
+        width: 100%;
+    }
+
+    .right {
+        width: 100%;
+        flex: 0 0 100%;
+        gap: 2rem;
+        padding: 1.5rem;
+    }
+
+    .options {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    
+
+    h1 {
+        font-size: 1.2rem;
+    }
+    .reset{
+        font-size: 1rem;
+    }
+
+    footer{
+        position: static;
+        margin-top: 1rem;
+    }
+}

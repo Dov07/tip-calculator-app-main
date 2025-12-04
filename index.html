@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Tip calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+
+</head>
+
+<body>
+
+  <main>
+    <h1>SPLI<br>TTER</h1>
+    <div class="hero">
+      <div class="left">
+        <div class="left-top">
+          <div class="Ftext">
+            <h3>Bill</h3>
+            <input id="takeBill" class="takeBill" type="text">
+          </div>
+          <div class="tipText">
+            <h3>Select Tip %</h3>
+          </div>
+          <div class="options">
+            <button class="btn five" data-rate="5">5%</button>
+            <button class="btn ten" data-rate="10">10%</button>
+            <button class="btn fifteen" data-rate="15">15%</button>
+            <button class="btn twenty" data-rate="20">20%</button>
+            <button class="btn fifty" data-rate="50">50%</button>
+            <input id="costum" class="costum" placeholder="COSTUM" type="number" title="#" >
+           
+          </div>
+          <div class="people">
+            <div class="people-flex">
+              <h3 class="peopleText">Number of People</h3>
+              <p class="error-text"> Can't be zero</p>
+            </div>
+            
+            <input type="text" name="text" id="intext" class="textNumber"
+              style="background-image: url(/images/icon-person.svg); background-repeat: no-repeat; background-position: 10px 10px; text-align: right;">
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <!-- <div class="d"> -->
+          <div class="satir">
+
+
+            <div class="f1">
+              <p>Tip Amount</p>
+              <span>/ person</span>
+            </div>
+
+            <div>
+              <p class="totalA">0.00$</p>
+            </div>
+
+          </div>
+        <!-- </div> -->
+        <div class="satir">
+          <div class="f1">
+            <p>Total</p>
+            <span>/ person</span>
+          </div>
+          <div class="t">
+            <p class="totalB">0.00$</p>
+          </div>
+        </div>
+        <div>
+          <button class="reset">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    </div>
+  </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <footer>
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Olcay Vural</a>.
+  </footer>
+
+
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
